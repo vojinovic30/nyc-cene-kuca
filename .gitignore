@@ -1,0 +1,10 @@
+# podaci (oko 380 MB) se preuzimaju sa Kaggle-a, videti README
+data/
+
+# virtuelno okruženje i privremeni fajlovi
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# radni fajl, nije deo projekta
+CLAUDE.md
